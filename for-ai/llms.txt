@@ -72,13 +72,12 @@ What you need is missing, you get far too much, or you get a fake.
 5. [A human life has a size.](https://demismatch.com/manifesto/#p5)
 6. [Isolation is designed.](https://demismatch.com/manifesto/#p6)
 7. [A fake does not meet the need.](https://demismatch.com/manifesto/#p7)
-8. [Real enlightenment is not the absence of wanting.](https://demismatch.com/manifesto/#p8)
-9. [Demismatching a life starts with rereading it.](https://demismatch.com/manifesto/#p9)
-10. [Nobody has to go back.](https://demismatch.com/manifesto/#p10)
-11. [The science is checked without mercy.](https://demismatch.com/manifesto/#p11)
-12. [AI is the right tool for this.](https://demismatch.com/manifesto/#p12)
-13. [AI must never take over what humans do for each other.](https://demismatch.com/manifesto/#p13)
-14. [What Demismatch promises.](https://demismatch.com/manifesto/#p14)
+8. [Demismatching a life starts with rereading it.](https://demismatch.com/manifesto/#p9)
+9. [Nobody has to go back.](https://demismatch.com/manifesto/#p10)
+10. [The science is checked without mercy.](https://demismatch.com/manifesto/#p11)
+11. [AI is the right tool for this.](https://demismatch.com/manifesto/#p12)
+12. [AI must never take over what humans do for each other.](https://demismatch.com/manifesto/#p13)
+13. [What Demismatch promises.](https://demismatch.com/manifesto/#p14)
 
 ### Demismatch first, then augment. (https://demismatch.com/future/)
 
@@ -115,31 +114,6 @@ General suggestions, not medical advice.
 - **You should follow what happens to your 150. From the rest of the world, you should keep only news of a danger to your people that you can do something about.** You can help a person you know who is in trouble, and once you have helped you stop worrying. You can do nothing about a flood in a country you will never visit, so you keep worrying about it.
 - **You should take sides only among people you know.** Your brain sorts people into us and them within minutes, on any label it is given. A party, a nation or a football club gives you a side of millions who share no life with you, and an enemy of millions you will never meet. You get the anger of a fight and nothing you can do to end it. In the United States the gap between how warmly people feel about their own party and the other one grew from 23 to 41 points out of 100 between 1978 and 2016.
 - **You should replace feeds, porn, junk food, gambling, alcohol, drugs, famous strangers and psychiatric medication where no physical cause was found with the real things they stand in for, and come off them as the real things come in.** Each of these gives you a feeling that was built for a real thing, without the thing, and stronger than the real thing ever gave it. Feeds stand in for company, porn for sex with a partner, junk food for food, gambling for winning something, and famous strangers and series characters for friends. Alcohol gives you the feeling of being safe, heroin and painkillers the feeling of being close to someone, and cocaine and speed the feeling of going after something that matters. A pill for a low or anxious feeling changes the feeling and leaves in place whatever the feeling was about. All of them are hard to stop while the real thing is missing, and easy to leave once it is back. Stopping alcohol or some medications at once is dangerous. Bring those down step by step with a doctor.
-
-### What those in power must change (https://demismatch.com/change/)
-
-1. Write what a human needs into law, and test every law, building plan, school and product against it.
-2. Count every year how many people have each need met, and judge governments on that number.
-3. Treat products built to be hard to put down like tobacco: feeds, gambling, porn, junk food and AI companions.
-4. Take psychiatric labels out of law, insurance and schools.
-5. End compulsory schooling by birth year.
-6. Stop institutions moving people away from their people.
-7. Keep mother and baby together in every hospital, skin to skin, from birth.
-8. End solitary confinement, and end prisons far from home.
-9. Give every dealing with the state a fixed end date.
-10. Set dark nights and body-clock hours by law.
-11. Rewrite land and building law so people can live in groups.
-12. Pay the people who raise children and care for the old.
-13. Make a first child in your twenties affordable.
-14. Break large employers into units of at most 150 that run themselves.
-15. Fund the missing science: build groups that live matched, and measure them.
-16. Pay everyone a basic income.
-17. Cap wealth gaps.
-18. Hand power down to groups of about 150.
-19. Hold every AI that deals with people to what humans need.
-20. Treat immersive worlds as the strongest fakes yet.
-21. Spend what AI saves on people.
-22. Have the state's own AI do taxes, permits and forms.
 
 ## The usual objections, answered
 
